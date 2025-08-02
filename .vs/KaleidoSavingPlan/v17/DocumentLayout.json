@@ -1,0 +1,304 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\integrations\\kaleido\\implementations\\powerstatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\integrations\\kaleido\\implementations\\powerstatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\integrations\\kaleido\\shared\\httprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\integrations\\kaleido\\shared\\httprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\services\\implementations\\kaleidonodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\services\\implementations\\kaleidonodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\azure-function\\functions\\stopinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|solutionrelative:azure-function\\functions\\stopinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\azure-function\\functions\\startinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|solutionrelative:azure-function\\functions\\startinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\integrations\\kaleido\\implementations\\nodesinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\integrations\\kaleido\\implementations\\nodesinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\integrations\\kaleido\\implementations\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\integrations\\kaleido\\implementations\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\integrations\\kaleido\\shared\\falsepositives.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\integrations\\kaleido\\shared\\falsepositives.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\integrations\\kaleido\\ikaleido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\integrations\\kaleido\\ikaleido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\azure-function\\scheduledefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|solutionrelative:azure-function\\scheduledefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\azure-function\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|solutionrelative:azure-function\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\services\\implementations\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\services\\implementations\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\azure-function\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1E94CE49-3008-48FE-AC5D-8073997158B7}|azure-function\\KaleidoSavingPlan.csproj|solutionrelative:azure-function\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\integrations\\smtp\\implementations\\simplesmtp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\integrations\\smtp\\implementations\\simplesmtp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|d:\\dev\\vsdevprojects\\kaleidosavingplan\\src\\services\\ikaleidonodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}|src\\KaleidoSavingPlan.Core.csproj|solutionrelative:src\\services\\ikaleidonodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "readme.md",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\readme.md",
+              "RelativeDocumentMoniker": "readme.md",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\readme.md",
+              "RelativeToolTip": "readme.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-02T00:43:43.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HttpRequest.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Shared\\HttpRequest.cs",
+              "RelativeDocumentMoniker": "src\\Integrations\\Kaleido\\Shared\\HttpRequest.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Shared\\HttpRequest.cs",
+              "RelativeToolTip": "src\\Integrations\\Kaleido\\Shared\\HttpRequest.cs",
+              "ViewState": "AgIAAAoAAABAmpmZmZk0wCIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:29:34.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Client.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Implementations\\Client.cs",
+              "RelativeDocumentMoniker": "src\\Integrations\\Kaleido\\Implementations\\Client.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Implementations\\Client.cs",
+              "RelativeToolTip": "src\\Integrations\\Kaleido\\Implementations\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:27:20.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PowerStateController.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Implementations\\PowerStateController.cs",
+              "RelativeDocumentMoniker": "src\\Integrations\\Kaleido\\Implementations\\PowerStateController.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Implementations\\PowerStateController.cs",
+              "RelativeToolTip": "src\\Integrations\\Kaleido\\Implementations\\PowerStateController.cs",
+              "ViewState": "AgIAAAsAAACACQAAAAAhwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:12:23.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IKaleido.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\IKaleido.cs",
+              "RelativeDocumentMoniker": "src\\Integrations\\Kaleido\\IKaleido.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\IKaleido.cs",
+              "RelativeToolTip": "src\\Integrations\\Kaleido\\IKaleido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:12:02.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FalsePositives.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Shared\\FalsePositives.cs",
+              "RelativeDocumentMoniker": "src\\Integrations\\Kaleido\\Shared\\FalsePositives.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Shared\\FalsePositives.cs",
+              "RelativeToolTip": "src\\Integrations\\Kaleido\\Shared\\FalsePositives.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:53:14.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\local.settings.json",
+              "RelativeDocumentMoniker": "azure-function\\local.settings.json",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\local.settings.json",
+              "RelativeToolTip": "azure-function\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-01T22:39:09.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ScheduleDefinition.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\ScheduleDefinition.cs",
+              "RelativeDocumentMoniker": "azure-function\\ScheduleDefinition.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\ScheduleDefinition.cs",
+              "RelativeToolTip": "azure-function\\ScheduleDefinition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:36:44.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NodesInfo.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Implementations\\NodesInfo.cs",
+              "RelativeDocumentMoniker": "src\\Integrations\\Kaleido\\Implementations\\NodesInfo.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\Kaleido\\Implementations\\NodesInfo.cs",
+              "RelativeToolTip": "src\\Integrations\\Kaleido\\Implementations\\NodesInfo.cs",
+              "ViewState": "AgIAAAMAAAAAAQAAAMAtwCUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:29:23.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KaleidoNodeService.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Services\\Implementations\\KaleidoNodeService.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Implementations\\KaleidoNodeService.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Services\\Implementations\\KaleidoNodeService.cs",
+              "RelativeToolTip": "src\\Services\\Implementations\\KaleidoNodeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:29:14.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IKaleidoNodeService.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Services\\IKaleidoNodeService.cs",
+              "RelativeDocumentMoniker": "src\\Services\\IKaleidoNodeService.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Services\\IKaleidoNodeService.cs",
+              "RelativeToolTip": "src\\Services\\IKaleidoNodeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:29:12.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\Program.cs",
+              "RelativeDocumentMoniker": "azure-function\\Program.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\Program.cs",
+              "RelativeToolTip": "azure-function\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:29:04.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StartInstances.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\Functions\\StartInstances.cs",
+              "RelativeDocumentMoniker": "azure-function\\Functions\\StartInstances.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\Functions\\StartInstances.cs",
+              "RelativeToolTip": "azure-function\\Functions\\StartInstances.cs",
+              "ViewState": "AgIAAAcAAACgaGZmZgYwwCEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:28:33.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StopInstances.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\Functions\\StopInstances.cs",
+              "RelativeDocumentMoniker": "azure-function\\Functions\\StopInstances.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\azure-function\\Functions\\StopInstances.cs",
+              "RelativeToolTip": "azure-function\\Functions\\StopInstances.cs",
+              "ViewState": "AgIAAA0AAABAmpmZmZkVwBAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:28:42.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SimpleSmtp.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\SMTP\\Implementations\\SimpleSmtp.cs",
+              "RelativeDocumentMoniker": "src\\Integrations\\SMTP\\Implementations\\SimpleSmtp.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Integrations\\SMTP\\Implementations\\SimpleSmtp.cs",
+              "RelativeToolTip": "src\\Integrations\\SMTP\\Implementations\\SimpleSmtp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T23:41:40.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Services\\Implementations\\NotificationService.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Implementations\\NotificationService.cs",
+              "ToolTip": "D:\\Dev\\VSDevProjects\\KaleidoSavingPlan\\src\\Services\\Implementations\\NotificationService.cs",
+              "RelativeToolTip": "src\\Services\\Implementations\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:11:20.646Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaleidoSavingPlan.Core", "src\KaleidoSavingPlan.Core.csproj", "{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "azure-function", "azure-function", "{482E2A5A-7614-4FD6-5D06-8CDD9AB97928}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaleidoSavingPlan", "azure-function\KaleidoSavingPlan.csproj", "{1E94CE49-3008-48FE-AC5D-8073997158B7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}"
+	ProjectSection(SolutionItems) = preProject
+		readme.md = readme.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Debug|x64.Build.0 = Debug|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Debug|x86.Build.0 = Debug|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Release|x64.ActiveCfg = Release|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Release|x64.Build.0 = Release|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Release|x86.ActiveCfg = Release|Any CPU
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE}.Release|x86.Build.0 = Release|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Debug|x64.Build.0 = Debug|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Debug|x86.Build.0 = Debug|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Release|x64.ActiveCfg = Release|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Release|x64.Build.0 = Release|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Release|x86.ActiveCfg = Release|Any CPU
+		{1E94CE49-3008-48FE-AC5D-8073997158B7}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{79BC373B-CF1F-435A-B8F5-E3E46525F0DE} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{1E94CE49-3008-48FE-AC5D-8073997158B7} = {482E2A5A-7614-4FD6-5D06-8CDD9AB97928}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FAC0A6E0-BB02-4623-814A-960B465811CB}
+	EndGlobalSection
+EndGlobal

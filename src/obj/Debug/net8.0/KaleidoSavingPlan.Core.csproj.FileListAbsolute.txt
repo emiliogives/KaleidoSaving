@@ -1,0 +1,13 @@
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\bin\Debug\net8.0\Assets\EmailTemplate.html
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\bin\Debug\net8.0\KaleidoSavingPlan.Core.deps.json
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\bin\Debug\net8.0\KaleidoSavingPlan.Core.dll
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\bin\Debug\net8.0\KaleidoSavingPlan.Core.pdb
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\KaleidoSavingPlan.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\KaleidoSavingPlan.Core.AssemblyInfoInputs.cache
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\KaleidoSavingPlan.Core.AssemblyInfo.cs
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\KaleidoSavingPlan.Core.csproj.CoreCompileInputs.cache
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\KaleidoSavingPlan.Core.dll
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\refint\KaleidoSavingPlan.Core.dll
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\KaleidoSavingPlan.Core.pdb
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\ref\KaleidoSavingPlan.Core.dll
+D:\Dev\VSDevProjects\KaleidoSavingPlan\src\obj\Debug\net8.0\KaleidoSavingPlan.Core.csproj.AssemblyReference.cache

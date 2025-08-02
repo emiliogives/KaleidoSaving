@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34309.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KaleidoSavingPlan", "KaleidoSavingPlan.csproj", "{DED9F3B8-6DC0-45EC-83BA-904E7DA7B87B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KaleidoSavingPlan.Core", "..\src\KaleidoSavingPlan.Core.csproj", "{8665B1AD-6A79-4D64-889C-CFB988653F3D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DED9F3B8-6DC0-45EC-83BA-904E7DA7B87B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DED9F3B8-6DC0-45EC-83BA-904E7DA7B87B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DED9F3B8-6DC0-45EC-83BA-904E7DA7B87B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DED9F3B8-6DC0-45EC-83BA-904E7DA7B87B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9B3D456-682C-4174-841C-A4D12A59DEC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9B3D456-682C-4174-841C-A4D12A59DEC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9B3D456-682C-4174-841C-A4D12A59DEC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9B3D456-682C-4174-841C-A4D12A59DEC1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8665B1AD-6A79-4D64-889C-CFB988653F3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8665B1AD-6A79-4D64-889C-CFB988653F3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8665B1AD-6A79-4D64-889C-CFB988653F3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8665B1AD-6A79-4D64-889C-CFB988653F3D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BBC31543-E703-46D4-9D5D-4BE890FEDF40}
+	EndGlobalSection
+EndGlobal
