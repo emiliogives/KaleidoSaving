@@ -9,6 +9,6 @@
         public const string StartSchedule = "0 0 0 * * *"; // 12am UTC
         public const string StopSchedule = "*/30 * * * * *"; // 6am UTC
 
-        public static readonly string[] SkipNodeNames = [];
+        public static readonly string[] SkipNodeNames = [];// Nodes excluded from saving plan
     }
 }

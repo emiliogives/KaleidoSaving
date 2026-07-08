@@ -10,7 +10,7 @@ local.settings.json
 *.userosscache
 *.sln.docstates
 
-# User-specific files (MonoDevelop/Xamarin Studio)
+# User-specific files 
 *.userprefs
 
 # Build results
@@ -24,11 +24,14 @@ bld/
 [Bb]in/
 [Oo]bj/
 [Ll]og/
+bin*/
+obj*/
+.vs*/
+properties*/
+Properties*/
 
 # Visual Studio 2015 cache/options directory
 .vs/
-# Uncomment if you have tasks that create the project's static files in wwwroot
-#wwwroot/
 
 # MSTest test Results
 [Tt]est[Rr]esult*/
@@ -140,6 +143,7 @@ DocProject/Help/html
 
 # Click-Once directory
 publish/
+Properties/
 
 # Publish Web Output
 *.[Pp]ublish.xml
